@@ -135,7 +135,7 @@ forside = '''<section class="hero hero-dark band-dark">
           <p>Fjerde generation i Langhe. Ti mennesker, &eacute;n mark, samme arbejde hver dag.
             AL-MA er Alessandras og Matteos eget navn - samme ving&aring;rde som Giribaldi,
             men en yngre stemme. Og &oslash;kologisk Barolo, hvilket i Piemonte stadig er undtagelsen.</p>
-          <a class="arrow" href="producenter.html#alma">Nebbiolo, Barolo og Ravera</a>
+          <a class="arrow" href="producenter.html#alma">Nebbiolo, Barbera, Barolo og Ravera</a>
         </div>
       </div>
 
@@ -171,13 +171,29 @@ alma_wines = (
           ("Metode", "16 dages skalmaceration ved ca. 28 &deg;C, 40 dage p&aring; st&aring;l. Derefter ca. 15 mdr. p&aring; barrique, min. 6 mdr. p&aring; flaske")],
          "Intens rubinr&oslash;d med orange sk&aelig;r. Rose, hindb&aelig;r, vanilje og balsamiske toner. T&oslash;r, fyldig og rund, med unge tanniner, syltede r&oslash;de b&aelig;r og et strejf kanel.",
          [("165 kr./fl.", "ved 6 stk. &middot; 990 kr. i alt"), ("~Enkeltflaske: 189 kr.", "")]) +
+    wine("barbera", "Barbera d'Alba Superiore",
+         "Alba &middot; &Aring;rgang 2024 &middot; &Oslash;kologisk",
+         "Nebbiolo kan v&aelig;re en alvorlig f&aelig;tter. Barbera er den anden side af familien: bl&oslash;dere tanniner, mere syre, mere saft.",
+         "barbera.png", "Barbera d'Alba Superiore fra AL-MA",
+         [("Drue", "100 % Barbera"),
+          ("Appellation", "D.O.C. Barbera d'Alba Superiore, Alba (380 moh., syd-sydvest)"),
+          ("Alkohol", "14 %"),
+          ("Metode", "11 dages maceration, derefter st&aring;ltank. Ca. 8 mdr. p&aring; 30 hl fade, min. 3 mdr. p&aring; flaske")],
+         "Kirseb&aelig;r og jordb&aelig;r, lidt blomme. T&oslash;r, med bl&oslash;de tanniner og en syre, der holder det hele friskt. "
+         "Til and, vildt og det fede vinterbord, hvis man vil have noget lidt bl&oslash;dere i glasset.",
+         [],
+         extra='<p class="etiket"><b>Ingredienser</b>&Oslash;kologiske druer. Konserveringsmidler og antioxidanter: '
+               'kaliummetabisulfit (<strong>sulfitter</strong>).</p>'
+               '<p class="etiket"><b>N&aelig;ringsindhold pr. 100 ml</b>Energi 347 kJ / 83 kcal. Kulhydrat 1,4 g, '
+               'heraf sukkerarter 0,3 g. Indeholder ubetydelige m&aelig;ngder fedt, m&aelig;ttede fedtsyrer, protein og salt. '
+               '<br><a href="https://s.imero.io/9wqx5Xw" target="_blank" rel="noopener" style="text-decoration:underline">Se producentens e&#8209;label</a></p>') +
     wine("barolo", "Barolo",
          "Novello &middot; &Aring;rgang 2022 &middot; &Oslash;kologisk",
          "En rigtig god Barolo, uden at ville v&aelig;re mere, end den er.",
          "barolo.png", "Barolo fra AL-MA",
          [("Drue", "100 % Nebbiolo (Michet, Lampia, Ros&eacute;)"),
-          ("Appellation", "D.O.C.G. Barolo, Novello (350&ndash;400 moh., syd)"),
-          ("Metode", "20 dages traditionel maceration ved 30&ndash;35 &deg;C. 4 mdr. p&aring; st&aring;l, derefter 2 &aring;r p&aring; fransk eg. Flaskelagret i ving&aring;rdens underjordiske k&aelig;lder ved 16 &deg;C")],
+          ("Appellation", "D.O.C.G. Barolo, Novello (350-400 moh., syd)"),
+          ("Metode", "20 dages traditionel maceration ved 30-35 &deg;C. 4 mdr. p&aring; st&aring;l, derefter 2 &aring;r p&aring; fransk eg. Flaskelagret i ving&aring;rdens underjordiske k&aelig;lder ved 16 &deg;C")],
          "Intens rubinr&oslash;d, med murstensr&oslash;de nuancer efter lagring. R&oslash;de b&aelig;r, kirseb&aelig;r, et strejf hvid peber. Varm og bl&oslash;d, med indpakkende tanniner og en krydret afslutning.",
          [("250 kr./fl.", "ved 3 stk. &middot; 750 kr. i alt"),
           ("235 kr./fl.", "ved 6 stk. &middot; 1.410 kr. i alt"),
@@ -303,7 +319,7 @@ producenter = '''<section class="hero band-dark" style="padding:58px 0 52px">
     </div>
 
     <div class="wines-head">
-      <p class="eyebrow">Tre vine fra Langhe</p>
+      <p class="eyebrow">Fire vine fra Langhe</p>
       <p>Fra en hverdags-Nebbiolo til Barolos mest anerkendte enkeltmark.</p>
     </div>
 ''' + alma_wines + '''
@@ -562,7 +578,7 @@ kontakt = '''<section class="hero band-dark" style="padding:58px 0 52px">
 # ---------------------------------------------------------------- skriv
 
 write("index.html", "Decent Wines - K&K Vinimport ApS",
-      "Vinimport fra få producenter i Catalonien og Piemonte. Ingen støj – bare ordentlig vin til anstændige priser.",
+      "Vinimport fra få producenter i Catalonien og Piemonte. Ingen støj - bare ordentlig vin til anstændige priser.",
       "index.html", forside)
 
 write("producenter.html", "Producenterne - Decent Wines",
