@@ -181,8 +181,10 @@ alma_wines = (
           ("Metode", "11 dages maceration, derefter st&aring;ltank. Ca. 8 mdr. p&aring; 30 hl fade, min. 3 mdr. p&aring; flaske")],
          "Kirseb&aelig;r og jordb&aelig;r, lidt blomme. T&oslash;r, med bl&oslash;de tanniner og en syre, der holder det hele friskt. "
          "Til and, vildt og det fede vinterbord, hvis man vil have noget lidt bl&oslash;dere i glasset.",
-         [],
-         extra='<p class="etiket"><b>Ingredienser</b>&Oslash;kologiske druer. Konserveringsmidler og antioxidanter: '
+         [("165 kr./fl.", "ved 6 stk. &middot; 990 kr. i alt"), ("~Enkeltflaske: 189 kr.", "")],
+         extra='<p class="etiket"><b>Et lille parti</b>Vi har hentet fire kasser hjem. '
+               'Mest for at se, om I har det som os.</p>'
+               '<p class="etiket"><b>Ingredienser</b>&Oslash;kologiske druer. Konserveringsmidler og antioxidanter: '
                'kaliummetabisulfit (<strong>sulfitter</strong>).</p>'
                '<p class="etiket"><b>N&aelig;ringsindhold pr. 100 ml</b>Energi 347 kJ / 83 kcal. Kulhydrat 1,4 g, '
                'heraf sukkerarter 0,3 g. Indeholder ubetydelige m&aelig;ngder fedt, m&aelig;ttede fedtsyrer, protein og salt. '
